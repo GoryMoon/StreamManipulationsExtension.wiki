@@ -1,1 +1,1 @@
-Welcome to the StreamEngineerExtension wiki!
+Welcome to the StreamManipulationsExtension wiki!
