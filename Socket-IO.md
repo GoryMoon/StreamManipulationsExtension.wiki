@@ -1,7 +1,7 @@
 # Socket IO API
 
 ## Connect to backend
-Setup a Socket.IO 2.+ Websocket to `wss://giapi.gorymoon.se/v2`. You should retry to reconnect to the backend if the connection is lost, some work can be done and the backend can be restarted (won't be common that it restarts).
+Setup a Socket.IO 2.+ Websocket to `wss://smapi.gorymoon.se/v2`. You should retry to reconnect to the backend if the connection is lost, some work can be done and the backend can be restarted (won't be common that it restarts).
 
 The API needs a token that the streamer provides with the `token` [query parameter](https://socket.io/docs/client-api/#With-query-parameters) (specifics on how to depends on the library you use)
 
